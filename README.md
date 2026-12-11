@@ -1,6 +1,6 @@
-# 王钟瀚 · Zhonghan Wang
+# Zhonghan Wang
 
-Independent researcher working on matrix theory, formal verification in Lean, and theoretical machine learning.
+Independent researcher in matrix theory.
 
 [Research index](https://github.com/Wangzhonghan311/research) · [ORCID](https://orcid.org/0009-0005-0318-3804)
 
