@@ -1,6 +1,6 @@
 # Zhonghan Wang
 
-Independent researcher in matrix theory.
+Independent researcher in reinforcement learning and mathematics.
 
 [Research index](https://github.com/Wangzhonghan311/research) · [ORCID](https://orcid.org/0009-0005-0318-3804)
 
